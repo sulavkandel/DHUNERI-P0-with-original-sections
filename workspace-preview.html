@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/screen.css?v=2">
+    <link rel="stylesheet" href="assets/css/land-v2.css?v=1">
+    <link rel="stylesheet" href="assets/css/land-v2-river.css?v=1">
+    <link rel="stylesheet" href="assets/css/craft-v2.css?v=1">
+    <link rel="stylesheet" href="assets/css/craft-v2-responsive.css?v=1">
+    <link rel="stylesheet" href="assets/css/farmers-v3.css?v=1">
+    <link rel="stylesheet" href="assets/css/farmers-v3-responsive.css?v=1">
+    
+        <link rel="stylesheet" href="assets/css/cardamom-field-reveal.css">
+    
+    <link rel="stylesheet" href="assets/css/home-p0.css">
+    <link rel="stylesheet" href="assets/css/subscribe-v2.css">
+
+    <script>document.documentElement.classList.add('js-enabled');</script>
+    <noscript><style>.fade-up, .farmers-v3-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <script defer data-domain="dhuneri.com" src="https://plausible.io/js/script.js"></script>
+
+    
+</head>
+<body class="homepage-p0 home-template">
+
+    {{!-- Each template renders site-nav itself (navClass varies: on-dark heroes absorb the nav). --}}
+    
+
+
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="homepage-p0">
+<header class="site-header " aria-label="DHUNERI site header">
+    <a class="brand" href="/" aria-label="DHUNERI home">
+        <span class="brand-script" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" width="1.4em" height="1em" role="img" aria-label="Dhuneri">
+    <desc>ᤍᤢᤴᤢᤖᤡ</desc>
+    <path fill="currentColor" d="M22.82 77.47L22.82 77.47Q18.72 77.47 15.23 76.25Q11.74 75.02 8.96 73.19Q6.19 71.35 4.32 69.52Q2.45 67.68 1.58 66.46L1.58 66.46L3.60 64.66Q7.06 67.82 10.26 69.48Q13.46 71.14 16.60 71.71Q19.73 72.29 22.97 72.29L22.97 72.29Q28.73 72.29 32.44 69.91Q36.14 67.54 36.14 62.21L36.14 62.21Q36.14 60.26 35.10 58.25Q34.06 56.23 31.61 54.86Q29.16 53.50 24.91 53.50L24.91 53.50Q22.03 53.50 20.09 53.78Q18.14 54.07 16.70 54.65L16.70 54.65L16.06 54L17.14 44.64Q11.59 44.28 7.63 43.09Q3.67 41.90 1.44 40.32L1.44 40.32L1.44 35.14Q5.47 37.51 10.76 38.52Q16.06 39.53 21.31 39.53L21.31 39.53Q24.19 39.53 28.04 39.20Q31.90 38.88 35.71 37.91Q39.53 36.94 42.12 35.14L42.12 35.14L42.12 40.32Q39.46 42.48 33.70 43.60Q27.94 44.71 20.81 44.71L20.81 44.71L20.16 50.83Q21.24 50.47 22.97 50.26Q24.70 50.04 25.92 50.04L25.92 50.04Q30.24 50.04 33.95 51.34Q37.66 52.63 39.92 55.40Q42.19 58.18 42.19 62.78L42.19 62.78Q42.19 67.10 39.85 70.42Q37.51 73.73 33.16 75.60Q28.80 77.47 22.82 77.47ZM12.74 94.68L12.74 94.68Q10.44 94.68 7.92 94.07Q5.40 93.46 3.64 91.80Q1.87 90.14 1.87 87.05L1.87 87.05Q1.87 84.10 3.85 82.30Q5.83 80.50 8.57 80.50L8.57 80.50Q11.09 80.50 12.96 82.26Q14.83 84.02 14.83 86.76L14.83 86.76Q14.83 88.13 14.33 89.50L14.33 89.50Q17.71 89.21 21.56 87.95Q25.42 86.69 29.27 84.02Q33.12 81.36 36.58 76.97L36.58 76.97L39.38 76.61Q34.49 85.10 27.47 89.89Q20.45 94.68 12.74 94.68ZM8.35 89.64L8.35 89.64Q9.50 89.64 10.26 88.85Q11.02 88.06 11.02 86.98L11.02 86.98Q11.02 85.82 10.26 85.03Q9.50 84.24 8.35 84.24L8.35 84.24Q7.27 84.24 6.48 85.03Q5.69 85.82 5.69 86.98L5.69 86.98Q5.69 88.06 6.48 88.85Q7.27 89.64 8.35 89.64ZM64.73 61.99L64.73 61.99Q59.40 61.99 55.80 60.48Q52.20 58.97 49.97 56.59Q47.74 54.22 46.48 51.41Q45.22 48.60 44.57 45.94Q43.92 43.27 43.52 41.26Q43.13 39.24 42.48 38.45L42.48 38.45L44.35 34.99Q45.58 36.86 46.33 39.46Q47.09 42.05 47.99 44.89Q48.89 47.74 50.44 50.26Q51.98 52.78 54.65 54.54Q57.31 56.30 61.70 56.74L61.70 56.74Q60.19 54.29 60.19 51.48L60.19 51.48Q60.19 48.24 62.50 45.86Q64.80 43.49 69.19 43.49L69.19 43.49Q72.65 43.49 75.10 45.72Q77.54 47.95 77.54 51.77L77.54 51.77Q77.54 55.15 75.82 57.42Q74.09 59.69 71.21 60.84Q68.33 61.99 64.73 61.99ZM68.33 56.02L68.33 56.02Q70.20 56.02 71.57 54.68Q72.94 53.35 72.94 51.48L72.94 51.48Q72.94 49.61 71.57 48.28Q70.20 46.94 68.33 46.94L68.33 46.94Q66.46 46.94 65.12 48.28Q63.79 49.61 63.79 51.48L63.79 51.48Q63.79 53.35 65.12 54.68Q66.46 56.02 68.33 56.02ZM47.09 94.68L47.09 94.68Q44.78 94.68 42.26 94.07Q39.74 93.46 37.98 91.80Q36.22 90.14 36.22 87.05L36.22 87.05Q36.22 84.10 38.20 82.30Q40.18 80.50 42.91 80.50L42.91 80.50Q45.43 80.50 47.30 82.26Q49.18 84.02 49.18 86.76L49.18 86.76Q49.18 88.13 48.67 89.50L48.67 89.50Q52.06 89.21 55.91 87.95Q59.76 86.69 63.61 84.02Q67.46 81.36 70.92 76.97L70.92 76.97L73.73 76.61Q68.83 85.10 61.81 89.89Q54.79 94.68 47.09 94.68ZM42.70 89.64L42.70 89.64Q43.85 89.64 44.60 88.85Q45.36 88.06 45.36 86.98L45.36 86.98Q45.36 85.82 44.60 85.03Q43.85 84.24 42.70 84.24L42.70 84.24Q41.62 84.24 40.82 85.03Q40.03 85.82 40.03 86.98L40.03 86.98Q40.03 88.06 40.82 88.85Q41.62 89.64 42.70 89.64ZM89.42 75.53L81.72 77.33Q84.46 71.50 88.38 66.06Q92.30 60.62 96.66 55.84Q101.02 51.05 105.08 47.20Q109.15 43.34 112.25 40.68L112.25 40.68L81.43 40.68L83.23 35.50L120.24 35.50L119.74 37.94Q115.27 41.90 111.20 46.12Q107.14 50.33 103.54 54.58L103.54 54.58L121.54 76.25L117.36 77.33L100.94 57.74Q97.13 62.57 94.18 67.10Q91.22 71.64 89.42 75.53L89.42 75.53ZM134.28 40.68L121.90 40.68Q123.77 37.37 124.81 34.27Q125.86 31.18 125.86 28.44L125.86 28.44Q125.86 27.58 125.64 26.46Q125.42 25.34 124.42 24.30Q123.41 23.26 121.03 22.54Q118.66 21.82 114.41 21.82L114.41 21.82Q109.80 21.82 107.32 22.68Q104.83 23.54 103.93 24.80Q103.03 26.06 103.03 27.36L103.03 27.36Q103.03 29.81 104.76 31.75L104.76 31.75L101.16 32.69Q99.43 30.02 99.43 27.22L99.43 27.22Q99.43 24.55 100.84 22.14Q102.24 19.73 105.52 18.18Q108.79 16.63 114.41 16.63L114.41 16.63Q121.18 16.63 125.32 19.40Q129.46 22.18 129.46 27.72L129.46 27.72Q129.46 30.38 128.95 32.54Q128.45 34.70 127.94 35.50L127.94 35.50L136.08 35.50L134.28 40.68Z"/>
+</svg>
+</span>
+        <span class="brand-word">DHUNERI</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+
+    <nav id="nav-links" class="site-nav" aria-label="Primary navigation">
+        <a href="/the-land/">The Land</a>
+        <a href="/the-farmers/">The Farmers</a>
+        <a href="/the-craft/">The Craft</a>
+        <a href="/journal/">Journal</a>
+        <a class="nav-pill" href="/subscribe/">Subscribe</a>
+    </nav>
+</header>
+
+
+<main id="main">
+    <!-- ======================================================================
+         01 — HERO SECTION
+         ====================================================================== -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+        <div class="hero-video-wrap" aria-hidden="true">
+            <video 
+                class="hero-video" 
+                id="hero-video" 
+                autoplay 
+                muted 
+                loop 
+                playsinline 
+                preload="metadata" 
+                poster="assets/images/bhatti_mockup.jpg"
+                aria-hidden="true"
+            >
+                <source src="assets/video/cardamom_smoke_hero.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-grain"></div>
+        </div>
+
+        <div class="wrap">
+            <div class="hero-content">
+                <p class="hero-eyebrow">01 — Start here</p>
+
+                <h1 id="hero-title">The story behind<br><em>every pod.</em></h1>
+
+                <p class="hero-subheadline">
+                    <em>Grown in the cool mist of the Nepal hills, cured over wood fire, and carried to your shelf with the story of the people who grew it.</em>
+                </p>
+
+                <!-- REVIEW FLAG: 'carried to your shelf' implies current product availability -->
+
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#name-story">Discover the story <span aria-hidden="true">→</span></a>
+                    <a class="button button-quiet" href="/journal/">Explore the research <span aria-hidden="true">→</span></a>
+                </div>
+
+                <div class="hero-controls">
+                    <button class="video-control" id="video-toggle" type="button" data-video-toggle data-video-state="playing" aria-label="Pause background video">
+                        <span class="video-control-icon" aria-hidden="true"><i></i><i></i></span>
+                        <span class="video-control-label">Pause motion</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll" aria-hidden="true">
+            <span class="scroll-line"></span>
+            <span>Scroll to enter</span>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         02 — THE NAME (Sacred Hearth & Meaning Tabs)
+         ====================================================================== -->
+    <section id="name-story" class="name-story-section" aria-labelledby="name-story-title" data-name-story>
+        <div class="name-story-inner">
+            <div class="name-story-copy">
+                <p class="section-number">02 — The name</p>
+                <h2 id="name-story-title">The Sacred <em>Hearth.</em></h2>
+                <p class="name-story-lede"><strong>Dhuneri</strong> (dhoo-NEH-ree). In Limbu tradition, the Dhuneri is the sacred hearth at the centre of every home, where a small offering of food is placed each day in gratitude before the family eats.</p>
+                <p>Black cardamom is cured over wood fire. When a pod reaches your kitchen, those two hearths meet: the farmer’s and yours.</p>
+                <blockquote>“Food that was thanked before it reached you.”</blockquote>
+                <a class="name-next-link" href="#journey">Follow the journey <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="name-story-card">
+                <div class="name-card-topline">
+                    <span><i aria-hidden="true"></i> DHUNERI · THE NAME</span>
+                    <em>dhoo-NEH-ree</em>
+                </div>
+                <div class="name-card-image">
+                    <img src="assets/images/home-story/nunthala-wood-fire-kitchen.jpg" alt="Traditional Nepali kitchen with a wood-fire stove at Nunthala" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                    <div class="name-image-wash" aria-hidden="true"></div>
+                    <div class="name-image-caption">
+                        <span>TRADITIONAL KITCHEN · NUNTHALA, NEPAL</span>
+                        <strong>Where food gathers around fire.</strong>
+                    </div>
+                    <a class="name-image-credit" href="https://commons.wikimedia.org/wiki/File:Traditional_Nepali_kitchen_with_wood_fire_stove_at_Nunthala.jpg" target="_blank" rel="noopener noreferrer" aria-label="Photo credit and licence: Goutam1962, Creative Commons Attribution Share Alike 4.0">Photo: Goutam1962 · CC BY-SA 4.0</a>
+                </div>
+
+                <div class="name-meaning-wrap">
+                    <p class="name-meaning-label">WHAT THE NAME CARRIES</p>
+                    <div class="name-meaning-tabs" role="tablist" aria-label="Explore the meaning of DHUNERI">
+                        <button type="button" role="tab" class="name-meaning-tab is-active" id="name-tab-transformation" aria-selected="true" aria-controls="name-meaning-panel" tabindex="0" data-name-meaning="transformation">01 · Transformation</button>
+                        <button type="button" role="tab" class="name-meaning-tab" id="name-tab-gratitude" aria-selected="false" aria-controls="name-meaning-panel" tabindex="-1" data-name-meaning="gratitude">02 · Gratitude</button>
+                        <button type="button" role="tab" class="name-meaning-tab" id="name-tab-heritage" aria-selected="false" aria-controls="name-meaning-panel" tabindex="-1" data-name-meaning="heritage">03 · Heritage</button>
+                        <button type="button" role="tab" class="name-meaning-tab" id="name-tab-travels" aria-selected="false" aria-controls="name-meaning-panel" tabindex="-1" data-name-meaning="travels">04 · A name that travels</button>
+                    </div>
+                    <div class="name-meaning-panel" id="name-meaning-panel" role="tabpanel" aria-labelledby="name-tab-transformation" aria-live="polite" tabindex="0">
+                        <span class="name-meaning-index" data-name-index>01</span>
+                        <div>
+                            <h3 data-name-title>Transformation</h3>
+                            <p data-name-description>The hearth is where fire changes food — and where the pod receives its smoke. The transformation is part of the name’s story.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="name-card-foot">
+                    <span>A NEPALI KITCHEN</span>
+                    <span>NUNTHALA · NEPAL</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         03 — JOURNEY SECTION
+         ====================================================================== -->
+    <section id="journey" class="journey section-cream" aria-labelledby="journey-title">
+        <!-- Compatibility anchor for previous #routes links -->
+        <a id="routes" style="display:none;" aria-hidden="true"></a>
+        <div class="wrap journey-layout">
+            <div class="journey-intro">
+                <p class="section-number">03 — Follow the journey</p>
+                <h2 id="journey-title">Land, people<br><em>and craft.</em></h2>
+                <p class="journey-lead">Black cardamom’s story begins in Nepal’s hills. Explore the place, the people and the work behind every pod.</p>
+            </div>
+
+            <div class="route-list">
+                <!-- Row 01 · The Land -->
+                <a class="route-row" href="/the-land/" aria-label="01 The Land: Discover where black cardamom grows">
+                    <span class="route-index">01</span>
+                    <span class="route-icon" aria-hidden="true">
+                        <svg viewBox="0 0 40 40">
+                            <path d="M20 4 C14 12, 10 20, 14 30 C18 36, 26 36, 28 28 C30 18, 26 10, 20 4 Z"/>
+                            <path d="M20 6 L20 32"/>
+                            <path d="M16 16 Q20 20 24 16"/>
+                            <path d="M15 24 Q20 28 25 24"/>
+                        </svg>
+                    </span>
+                    <div class="route-copy">
+                        <strong>The Land</strong>
+                        <small>Discover where black cardamom grows.</small>
+                    </div>
+                    <span class="route-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <!-- Row 02 · The Farmers -->
+                <a class="route-row" href="/the-farmers/" aria-label="02 The Farmers: Understand the people and work behind the crop">
+                    <span class="route-index">02</span>
+                    <span class="route-icon" aria-hidden="true">
+                        <svg viewBox="0 0 40 40">
+                            <circle cx="20" cy="12" r="5"/>
+                            <path d="M12 34 C12 24, 28 24, 28 34"/>
+                            <path d="M6 18 Q14 14 20 18 Q26 14 34 18"/>
+                        </svg>
+                    </span>
+                    <div class="route-copy">
+                        <strong>The Farmers</strong>
+                        <small>Understand the people and work behind the crop.</small>
+                    </div>
+                    <span class="route-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <!-- Row 03 · The Craft -->
+                <a class="route-row" href="/the-craft/" aria-label="03 The Craft: Follow the journey from harvest to drying">
+                    <span class="route-index">03</span>
+                    <span class="route-icon" aria-hidden="true">
+                        <svg viewBox="0 0 40 40">
+                            <path d="M8 34 L32 34"/>
+                            <path d="M12 34 L12 26 L28 26 L28 34"/>
+                            <path d="M16 22 Q14 16 18 12 Q22 8 20 4"/>
+                            <path d="M24 22 Q22 16 26 12 Q30 8 28 4"/>
+                        </svg>
+                    </span>
+                    <div class="route-copy">
+                        <strong>The Craft</strong>
+                        <small>Follow the journey from harvest to drying.</small>
+                    </div>
+                    <span class="route-arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         04 — THE CROP SECTION (Interactive Terroir & Authentic Specimen)
+         ====================================================================== -->
+    <section id="crop" class="crop section-warm-cream" aria-labelledby="crop-title">
+        <div class="wrap crop-layout">
+            <div class="crop-narrative">
+                <div class="crop-heading">
+                    <p class="section-number">04 — The crop</p>
+                    <h2 id="crop-title">A spice rooted<br><em class="text-copper">in Nepal’s hills.</em></h2>
+                </div>
+
+                <div class="crop-copy">
+                    <p class="crop-lead">Black cardamom, locally known as <em>alaichi</em> in Nepal, is an aromatic spice derived from the dried fruit capsules of <em>Amomum subulatum</em>.</p>
+
+                    <!-- Terroir Interactive Module -->
+                    <div class="crop-terroir" aria-label="Explore origin terroirs">
+                        <div class="crop-terroir-header">
+                            <span class="crop-terroir-tag">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                <span>The 4 Origin Hills</span>
+                            </span>
+                            <span class="crop-terroir-hint">Click a district:</span>
+                        </div>
+
+                        <div class="crop-district-chips" role="tablist" aria-label="Himalayan districts">
+                            <button type="button" class="crop-district-btn is-active" data-district="taplejung" role="tab" aria-selected="true">Taplejung</button>
+                            <button type="button" class="crop-district-btn" data-district="panchthar" role="tab" aria-selected="false">Panchthar</button>
+                            <button type="button" class="crop-district-btn" data-district="ilam" role="tab" aria-selected="false">Ilam</button>
+                            <button type="button" class="crop-district-btn" data-district="sankhuwasabha" role="tab" aria-selected="false">Sankhuwasabha</button>
+                        </div>
+
+                        <div class="crop-terroir-panel" role="tabpanel" aria-live="polite">
+                            <span class="crop-alt-badge" id="cropAlt">1,800–2,200 m</span>
+                            <p class="crop-terroir-text" id="cropTerroirText">
+                                <strong>Taplejung Terroir:</strong> Glacial air beneath Mt. Kanchenjunga yields dense, resinous pods with penetrating camphor depth and wild herbal strength.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p>Behind every pod lies more than its distinctive flavour; it reflects generations of local knowledge, skilled hands, and careful craftsmanship, from tending the plants to harvesting and drying the capsules.</p>
+                    
+                    <p class="crop-signature">From the heart of Nepal’s hills to the heart of your kitchen.</p>
+
+                    <a class="text-link" href="/the-land/">
+                        <span>Explore the land</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+
+                    <!-- REVIEW FLAG: District list describes growing areas, not verified DHUNERI partners. Note that the signature line also recurs in Section 04. -->
+                </div>
+            </div>
+
+            <!-- Right Column: Specimen Showcase with Original Photo -->
+            <aside class="crop-specimen" aria-label="Authentic Specimen of Black Cardamom">
+                <div class="specimen-card">
+                    <div class="specimen-topbar">
+                        <span class="specimen-status">
+                            <span class="specimen-pulse" aria-hidden="true"></span>
+                            <span>Archive Specimen</span>
+                        </span>
+                        <span class="specimen-latin"><em>Amomum subulatum</em> · अलैंची</span>
+                    </div>
+
+                    <div class="specimen-stage">
+                        <picture>
+                            <source srcset="assets/images/dhuneri-farmers/cardamom-800.webp" type="image/webp">
+                            <img src="assets/images/dhuneri-farmers/cardamom.jpg" alt="Authentic dried black cardamom pods on clay plate from Dhuneri archives" loading="lazy" width="800" height="600">
+                        </picture>
+
+                        <!-- Hotspot 1: Outer Ribbed Capsule -->
+                        <button type="button" class="specimen-pin is-active" style="top: 48%; left: 77%;" data-spot="1" aria-label="Inspect 01: Ribbed Capsule">
+                            <span>1</span>
+                        </button>
+
+                        <!-- Hotspot 2: Resinous Seeds -->
+                        <button type="button" class="specimen-pin" style="top: 54%; left: 52%;" data-spot="2" aria-label="Inspect 02: Resinous Seeds">
+                            <span>2</span>
+                        </button>
+
+                        <!-- Hotspot 3: Hearth Cured Husk -->
+                        <button type="button" class="specimen-pin" style="top: 68%; left: 63%;" data-spot="3" aria-label="Inspect 03: Woodsmoke Cure">
+                            <span>3</span>
+                        </button>
+                    </div>
+
+                    <div class="specimen-drawer">
+                        <div class="specimen-tabs" role="tablist" aria-label="Specimen anatomy features">
+                            <button type="button" class="specimen-tab-btn is-active" data-spot="1" role="tab" aria-selected="true">01 · Ribbed Capsule</button>
+                            <button type="button" class="specimen-tab-btn" data-spot="2" role="tab" aria-selected="false">02 · Resinous Seeds</button>
+                            <button type="button" class="specimen-tab-btn" data-spot="3" role="tab" aria-selected="false">03 · Woodsmoke Cure</button>
+                        </div>
+
+                        <div class="specimen-detail-card" role="tabpanel" aria-live="polite">
+                            <h4 id="spotTitle"><span class="spot-num">01</span> The Ribbed Capsule</h4>
+                            <p id="spotDesc">Thick, longitudinally furrowed outer husk that shields precious volatile essential oils against torrential Himalayan monsoon rains.</p>
+                        </div>
+                    </div>
+
+                    <div class="specimen-footer">
+                        <span>Original Photograph · DHUNERI Archive</span>
+                        <span>Taplejung, Nepal</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         05 — WHY IT MATTERS (Interactive Value Chain & Real Photography)
+         ====================================================================== -->
+    <section id="why-it-matters" class="why-matters-section" aria-labelledby="why-matters-title" data-why-story data-asset-origin="assets/images/home-story/tehrathum-cardamom.jpg" data-asset-raw="assets/images/home-story/black-cardamom-pods.jpg" data-asset-value="assets/images/home-story/sankhuwasabha-cardamom-drying-project.jpg">
+        <a id="why" style="display:none;" aria-hidden="true"></a>
+        <div class="why-matters-inner">
+            <div class="why-matters-copy">
+                <p class="section-number">05 — Why it matters</p>
+                <h2 id="why-matters-title">Nepal grows the gold.<br><em>Someone else mints it.</em></h2>
+                <p class="why-matters-lede">Large cardamom is grown in Nepal’s eastern hills. Yet much of the crop leaves the country as a raw commodity, while more of its processing and brand value is captured elsewhere.</p>
+
+                <div class="why-stat" aria-label="Approximately 80 percent of Nepal's large cardamom crop is exported">
+                    <span class="why-stat-number">≈80<span>%</span></span>
+                    <span class="why-stat-copy">of Nepal’s large cardamom production is exported, mostly in raw form.</span>
+                    <span class="why-stat-source">Much of the crop still moves through raw-commodity channels before its finished identity is built.</span>
+                </div>
+
+                <a class="why-next-link" href="#craft">Follow the craft <span aria-hidden="true">↓</span></a>
+            </div>
+
+            <div class="why-value-card">
+                <div class="why-card-topline">
+                    <span class="why-card-kicker"><i aria-hidden="true"></i> The value chain</span>
+                    <span class="why-card-route">Nepal <b aria-hidden="true">→</b> market</span>
+                </div>
+
+                <div class="why-stage-visual">
+                    <img data-why-image src="assets/images/home-story/tehrathum-cardamom.jpg" alt="People among large cardamom plants in Tehrathum, Nepal" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                    <div class="why-image-wash" aria-hidden="true"></div>
+                    <div class="why-visual-caption">
+                        <span data-why-kicker>01 / AT ORIGIN</span>
+                        <strong data-why-image-title>Grown in Nepal’s hills</strong>
+                    </div>
+                    <a class="why-image-credit" data-why-credit href="https://commons.wikimedia.org/wiki/File:Tehrathum_cash_crop_cardamom.JPG" target="_blank" rel="noopener noreferrer" aria-label="Photo credit and licence: Bikash Bhattarai, Creative Commons Attribution Share Alike 3.0">Photo: Bikash Bhattarai · CC BY-SA 3.0</a>
+                </div>
+
+                <div class="why-stage-tabs" role="tablist" aria-label="Explore the cardamom value chain">
+                    <button type="button" class="why-stage-tab is-active" role="tab" id="why-tab-origin" aria-selected="true" aria-controls="why-stage-panel" tabindex="0" data-why-stage="origin">
+                        <span>01</span> Grown here
+                    </button>
+                    <button type="button" class="why-stage-tab" role="tab" id="why-tab-raw" aria-selected="false" aria-controls="why-stage-panel" tabindex="-1" data-why-stage="raw">
+                        <span>02</span> Leaves raw
+                    </button>
+                    <button type="button" class="why-stage-tab" role="tab" id="why-tab-value" aria-selected="false" aria-controls="why-stage-panel" tabindex="-1" data-why-stage="value">
+                        <span>03</span> Value added
+                    </button>
+                </div>
+
+                <div class="why-stage-panel" id="why-stage-panel" role="tabpanel" aria-labelledby="why-tab-origin" aria-live="polite" tabindex="0">
+                    <div class="why-panel-heading">
+                        <span class="why-panel-index" data-why-index>01</span>
+                        <h3 data-why-title>Grown close to the source</h3>
+                    </div>
+                    <p data-why-description>Farmers cultivate large cardamom in the cool, moist and shaded hills of Nepal. The crop begins with local knowledge and work on the land.</p>
+                </div>
+
+                <div class="why-card-foot">
+                    <span class="why-foot-label">DHUNERI’S AMBITION</span>
+                    <p>Keep more of the craft, value and identity connected to Nepal — through curing, grading, packing and a named origin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         06 — THE CRAFT
+         ====================================================================== -->
+    <section id="craft" class="craft-section section-cream" aria-labelledby="craft-title">
+        <div class="wrap">
+            <p class="craft-eyebrow">06 — The craft</p>
+
+            <div class="craft-layout">
+                <div class="craft-copy">
+                    <h2 id="craft-title">What fire brings <em class="text-copper">to the pod.</em></h2>
+                    <p class="craft-desc">From hand-picked capsules to the traditional bhatti, the craft behind black cardamom is a story of time, heat and care.</p>
+                    
+                    <a class="button button-dark" href="/the-craft/">
+                        <span>Explore the craft</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <figure class="craft-visual">
+                    <img 
+                        src="assets/images/nepal-cardamom-Marcel-Thiele-original.jpg" 
+                        alt="People gathered around a traditional stone drying structure with cardamom in Sankhuwasabha, Nepal" 
+                        width="4256" 
+                        height="2832" 
+                        loading="lazy"
+                    >
+                    <figcaption class="craft-caption">
+                        Cardamom project, Sankhuwasabha, Nepal, 2013 · Photograph by Marcel Thiele · <a href="https://commons.wikimedia.org/wiki/File:Nepal_CSR_Project_Spices_for_Health_2013_-_Spicehunter_Purple_Cardamom.jpg" target="_blank" rel="noopener">Original photograph</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Resized. An independent 2013 project; not DHUNERI staff or partners. People depicted are identifiable; model release status unverified — confirm before publishing.
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         07 — DISPATCH SECTION (Ghost Members Signup)
+         ====================================================================== -->
+    <section id="dispatch" class="dispatch" aria-labelledby="dispatch-title">
+        <div class="dispatch-glyph" aria-hidden="true">ᤍᤢᤴᤢᤖᤡ</div>
+        <div class="dispatch-copy">
+            <p class="section-number">07 — Return when ready</p>
+            <h2 id="dispatch-title">Stay near<br><em>the hearth.</em></h2>
+            <p>One Field Dispatch a month: new research, field notes, and the next verified finding.</p>
+        </div>
+        <form class="dispatch-form" data-members-form="subscribe">
+            <label for="dispatch-email">Your email</label>
+            <div class="dispatch-input-row">
+                <input id="dispatch-email" data-members-email name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+                <button type="submit">Join the record <span aria-hidden="true">→</span></button>
+            </div>
+            <p class="form-note">We will only use your email for DHUNERI field dispatches. Unsubscribe anytime.</p>
+            <p class="form-note is-success members-success" aria-live="polite">You’re on the record. Check your inbox to confirm.</p>
+            <p class="form-note members-error" data-members-error aria-live="polite"></p>
+        </form>
+    </section>
+
+    <script defer src="assets/js/home-story-sections.js"></script>
+</main>
+
+<div class="cfr-home-layer" aria-label="Interactive first-visit cardamom field reveal">
+    <div class="cfr-module" data-cfr-root data-cfr-state="initial" data-cfr-ground="assets/images/generated/cardamom-field-ground.jpg" data-cfr-cover="assets/images/dhuneri_mist_cover.jpg">
+        <div class="cfr-base" aria-hidden="true"></div>
+        <canvas class="cfr-veil" aria-hidden="true"></canvas>
+        <div class="cfr-vignette" aria-hidden="true"></div>
+        <div class="cfr-pointer" aria-hidden="true">
+            <svg viewBox="0 0 24 32" role="presentation"><path d="M4.6 2.8c0-1.2 1.7-1.7 2.4-.6l3.3 5.1V3.1c0-1.3 1.9-1.5 2.1-.2l.7 4.5V3.9c0-1.2 1.8-1.3 2-.1l.7 5.1V5.8c0-1.2 1.8-1.2 2-.1l.9 7.2c.3 2.5-.2 4.7-1.6 6.3l-3 3.5c-.6.7-1.7.7-2.3 0l-6.8-8.3c-.8-1-.6-2.5.4-3.3l.9-.7-2.8-4.7c-.4-.7-.8-1.8-.9-2.9Z"/></svg>
+        </div>
+        <button class="cfr-skip" type="button" data-cfr-skip>Skip field reveal</button>
+        <div class="cfr-state-readout" aria-live="polite"><span data-cfr-frame-label>01 · Initial</span><span class="cfr-progress" aria-hidden="true"><i data-cfr-progress></i></span></div>
+        <div class="cfr-onboarding"><span class="cfr-onboarding-icon" aria-hidden="true">✦</span><span data-cfr-instruction>Move through the field</span></div>
+        <div class="cfr-debug" aria-hidden="true"><span data-cfr-debug-frame>Frame 1</span><strong>Green direct</strong></div>
+    </div>
+</div>
+</div>
+
+
+    {{!-- Global footer. Ropani Ink. Grid 2fr/1fr/1fr/1fr → 2col ≤800px → 1col ≤480px. Column 1 carries the whisper members form. --}}
+<footer class="dh-footer">
+    <div class="dh-footer-inner">
+        <section class="footer-brand">
+            <div class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" width="1.4em" height="1em" role="img" aria-label="Dhuneri">
+    <desc>ᤍᤢᤴᤢᤖᤡ</desc>
+    <path fill="currentColor" d="M22.82 77.47L22.82 77.47Q18.72 77.47 15.23 76.25Q11.74 75.02 8.96 73.19Q6.19 71.35 4.32 69.52Q2.45 67.68 1.58 66.46L1.58 66.46L3.60 64.66Q7.06 67.82 10.26 69.48Q13.46 71.14 16.60 71.71Q19.73 72.29 22.97 72.29L22.97 72.29Q28.73 72.29 32.44 69.91Q36.14 67.54 36.14 62.21L36.14 62.21Q36.14 60.26 35.10 58.25Q34.06 56.23 31.61 54.86Q29.16 53.50 24.91 53.50L24.91 53.50Q22.03 53.50 20.09 53.78Q18.14 54.07 16.70 54.65L16.70 54.65L16.06 54L17.14 44.64Q11.59 44.28 7.63 43.09Q3.67 41.90 1.44 40.32L1.44 40.32L1.44 35.14Q5.47 37.51 10.76 38.52Q16.06 39.53 21.31 39.53L21.31 39.53Q24.19 39.53 28.04 39.20Q31.90 38.88 35.71 37.91Q39.53 36.94 42.12 35.14L42.12 35.14L42.12 40.32Q39.46 42.48 33.70 43.60Q27.94 44.71 20.81 44.71L20.81 44.71L20.16 50.83Q21.24 50.47 22.97 50.26Q24.70 50.04 25.92 50.04L25.92 50.04Q30.24 50.04 33.95 51.34Q37.66 52.63 39.92 55.40Q42.19 58.18 42.19 62.78L42.19 62.78Q42.19 67.10 39.85 70.42Q37.51 73.73 33.16 75.60Q28.80 77.47 22.82 77.47ZM12.74 94.68L12.74 94.68Q10.44 94.68 7.92 94.07Q5.40 93.46 3.64 91.80Q1.87 90.14 1.87 87.05L1.87 87.05Q1.87 84.10 3.85 82.30Q5.83 80.50 8.57 80.50L8.57 80.50Q11.09 80.50 12.96 82.26Q14.83 84.02 14.83 86.76L14.83 86.76Q14.83 88.13 14.33 89.50L14.33 89.50Q17.71 89.21 21.56 87.95Q25.42 86.69 29.27 84.02Q33.12 81.36 36.58 76.97L36.58 76.97L39.38 76.61Q34.49 85.10 27.47 89.89Q20.45 94.68 12.74 94.68ZM8.35 89.64L8.35 89.64Q9.50 89.64 10.26 88.85Q11.02 88.06 11.02 86.98L11.02 86.98Q11.02 85.82 10.26 85.03Q9.50 84.24 8.35 84.24L8.35 84.24Q7.27 84.24 6.48 85.03Q5.69 85.82 5.69 86.98L5.69 86.98Q5.69 88.06 6.48 88.85Q7.27 89.64 8.35 89.64ZM64.73 61.99L64.73 61.99Q59.40 61.99 55.80 60.48Q52.20 58.97 49.97 56.59Q47.74 54.22 46.48 51.41Q45.22 48.60 44.57 45.94Q43.92 43.27 43.52 41.26Q43.13 39.24 42.48 38.45L42.48 38.45L44.35 34.99Q45.58 36.86 46.33 39.46Q47.09 42.05 47.99 44.89Q48.89 47.74 50.44 50.26Q51.98 52.78 54.65 54.54Q57.31 56.30 61.70 56.74L61.70 56.74Q60.19 54.29 60.19 51.48L60.19 51.48Q60.19 48.24 62.50 45.86Q64.80 43.49 69.19 43.49L69.19 43.49Q72.65 43.49 75.10 45.72Q77.54 47.95 77.54 51.77L77.54 51.77Q77.54 55.15 75.82 57.42Q74.09 59.69 71.21 60.84Q68.33 61.99 64.73 61.99ZM68.33 56.02L68.33 56.02Q70.20 56.02 71.57 54.68Q72.94 53.35 72.94 51.48L72.94 51.48Q72.94 49.61 71.57 48.28Q70.20 46.94 68.33 46.94L68.33 46.94Q66.46 46.94 65.12 48.28Q63.79 49.61 63.79 51.48L63.79 51.48Q63.79 53.35 65.12 54.68Q66.46 56.02 68.33 56.02ZM47.09 94.68L47.09 94.68Q44.78 94.68 42.26 94.07Q39.74 93.46 37.98 91.80Q36.22 90.14 36.22 87.05L36.22 87.05Q36.22 84.10 38.20 82.30Q40.18 80.50 42.91 80.50L42.91 80.50Q45.43 80.50 47.30 82.26Q49.18 84.02 49.18 86.76L49.18 86.76Q49.18 88.13 48.67 89.50L48.67 89.50Q52.06 89.21 55.91 87.95Q59.76 86.69 63.61 84.02Q67.46 81.36 70.92 76.97L70.92 76.97L73.73 76.61Q68.83 85.10 61.81 89.89Q54.79 94.68 47.09 94.68ZM42.70 89.64L42.70 89.64Q43.85 89.64 44.60 88.85Q45.36 88.06 45.36 86.98L45.36 86.98Q45.36 85.82 44.60 85.03Q43.85 84.24 42.70 84.24L42.70 84.24Q41.62 84.24 40.82 85.03Q40.03 85.82 40.03 86.98L40.03 86.98Q40.03 88.06 40.82 88.85Q41.62 89.64 42.70 89.64ZM89.42 75.53L81.72 77.33Q84.46 71.50 88.38 66.06Q92.30 60.62 96.66 55.84Q101.02 51.05 105.08 47.20Q109.15 43.34 112.25 40.68L112.25 40.68L81.43 40.68L83.23 35.50L120.24 35.50L119.74 37.94Q115.27 41.90 111.20 46.12Q107.14 50.33 103.54 54.58L103.54 54.58L121.54 76.25L117.36 77.33L100.94 57.74Q97.13 62.57 94.18 67.10Q91.22 71.64 89.42 75.53L89.42 75.53ZM134.28 40.68L121.90 40.68Q123.77 37.37 124.81 34.27Q125.86 31.18 125.86 28.44L125.86 28.44Q125.86 27.58 125.64 26.46Q125.42 25.34 124.42 24.30Q123.41 23.26 121.03 22.54Q118.66 21.82 114.41 21.82L114.41 21.82Q109.80 21.82 107.32 22.68Q104.83 23.54 103.93 24.80Q103.03 26.06 103.03 27.36L103.03 27.36Q103.03 29.81 104.76 31.75L104.76 31.75L101.16 32.69Q99.43 30.02 99.43 27.22L99.43 27.22Q99.43 24.55 100.84 22.14Q102.24 19.73 105.52 18.18Q108.79 16.63 114.41 16.63L114.41 16.63Q121.18 16.63 125.32 19.40Q129.46 22.18 129.46 27.72L129.46 27.72Q129.46 30.38 128.95 32.54Q128.45 34.70 127.94 35.50L127.94 35.50L136.08 35.50L134.28 40.68Z"/>
+</svg>
+</div><span class="sr-only">Dhuneri</span>
+            <div class="footer-wordmark">DHUNERI</div>
+            <p class="fine">A research-phase black-cardamom project from Taplejung, Nepal.<br><br>Made in Kathmandu · Grown in Taplejung</p>
+
+            <form class="footer-whisper" data-members-form="subscribe">
+                <label class="footer-whisper-label" for="footer-email">One letter a month, from the hearth</label>
+                <div class="whisper-row">
+                    <input id="footer-email" data-members-email type="email" name="email" required placeholder="your email" autocomplete="email">
+                    <button type="submit">Sit by the fire →</button>
+                </div>
+                <p class="members-success" aria-live="polite">You're by the fire. Check your inbox to confirm.</p>
+                <p class="members-error" data-members-error aria-live="polite"></p>
+            </form>
+        </section>
+
+        <nav class="footer-col" aria-label="Story">
+            <h5>Story</h5>
+            <ul>
+                <li><a href="/the-land/">The Land</a></li>
+                <li><a href="/the-farmers/">The Farmers</a></li>
+                <li><a href="/the-craft/">The Craft</a></li>
+                <li><a href="/about/">About</a></li>
+            </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Read">
+            <h5>Read</h5>
+            <ul>
+                <li><a href="/journal/">Journal</a></li>
+                <li><a href="/journal/">Recipes</a></li>
+                <li><a href="/journal/">Research</a></li>
+                <li><a href="/subscribe/">Subscribe</a></li>
+            </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Elsewhere">
+            <h5>Elsewhere</h5>
+            <ul>
+                
+                
+                <li><a href="https://instagram.com/dhuneri" rel="noopener">Instagram</a></li>
+                <li><a href="mailto:hello@dhuneri.com">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="dh-footer-base">
+        <span>© 2026 DHUNERI · Two hearths touch.</span>
+        <span class="footer-ghost">Published with <a href="https://ghost.org" rel="noopener">Ghost</a></span>
+    </div>
+</footer>
+
+
+    
+        <script defer src="assets/js/cardamom-field-reveal.js"></script>
+        <script defer src="assets/js/crop-interactive.js"></script>
+    
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/land-v2.js"></script>
+    <script defer src="assets/js/land-v2-river.js?v=1"></script>
+    <script defer src="assets/js/craft-v2-bhatti-image.js"></script>
+    <script defer src="assets/js/craft-v2-harvest-image.js"></script>
+    <script defer src="assets/js/craft-v2-alternative-image.js"></script>
+    <script defer src="assets/js/craft-v2.js"></script>
+    <script defer src="assets/js/farmers-v3.js"></script>
+    
+</body>
+</html>
