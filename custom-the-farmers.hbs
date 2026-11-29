@@ -1,8 +1,11 @@
 {{!< default}}
-{{> "site-nav" navClass="on-light"}}
-<main id="main" class="farmers-v3">
-    
-        {{> "farmers-v3-a"}}
-        {{> "farmers-v3-b"}}
-    
-</main>
+
+{{#contentFor "body_class"}}farmers-page{{/contentFor}}
+
+<link rel="stylesheet" href="{{asset "css/dhuneri-farmers.css"}}">
+
+{{> "site-nav" navClass="on-dark"}}
+
+{{> "dhuneri-farmers"}}
+
+<script src="{{asset "js/dhuneri-farmers.js"}}" defer></script>
